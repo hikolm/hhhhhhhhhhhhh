@@ -1,0 +1,24 @@
+# متغيرات البيئة
+.env
+.env.local
+.env.*.local
+
+# المتطلبات المثبتة
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# محررات النصوص
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ملفات التطوير
+dist/
+build/
+*.log

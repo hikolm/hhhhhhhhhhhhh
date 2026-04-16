@@ -1,0 +1,28 @@
+{
+  "name": "telegram-bot-verification",
+  "version": "2.0.0",
+  "description": "بوت تليجرام للتحقق من الهوية مع جمع الصور والفيديو والموقع",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "verification"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.4.0",
+    "form-data": "^4.0.0",
+    "node-telegram-bot-api": "^0.61.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
